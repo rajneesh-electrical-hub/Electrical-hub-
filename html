@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Dashboard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0; padding: 0;
+      font-family: sans-serif;
+    }
+    body {
+      background-color: #f4f6f8;
+      padding: 16px;
+    }
+    .header {
+      margin-bottom: 20px;
+    }
+    .header h1 {
+      font-size: 1.5rem;
+      color: #333;
+    }
+    .dashboard-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .card p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1>Student Portal</h1>
+  </header>
+
+  <main class="dashboard-grid">
+    <div class="card">
+      <h2>Attendance</h2>
+      <p>Check your daily attendance and subject-wise percentages.</p>
+    </div>
+    <div class="card">
+      <h2>Fees</h2>
+      <p>View payment history, due dates, and receipts.</p>
+    </div>
+    <div class="card">
+      <h2>Notices & Info</h2>
+      <p>Time tables, sports updates, and parents' messages.</p>
+    </div>
+    <div class="card">
+      <h2>Report Cards</h2>
+      <p>Access term-wise results and academic performance.</p>
+    </div>
+  </main>
+
+</body>
+</html>
